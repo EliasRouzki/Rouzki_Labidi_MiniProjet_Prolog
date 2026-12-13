@@ -29,5 +29,3 @@ swipl -q -s Code/rouzki_labidi_main.pl -g demarrer -t halt
 swipl -s Code/rouzki_labidi_tests.pl -g run_tests -t halt
 ```
 
-Voir [Rouzki_Labidi_Rapport.pdf](Rouzki_Labidi_Rapport.pdf) pour les hypothèses,
-les sources, les résultats et les limites du projet.
